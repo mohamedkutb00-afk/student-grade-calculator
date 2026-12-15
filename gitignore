@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.vcxproj.user
+x64/
+x86/
+Debug/
+Release/
+[Bb]in/
+[Oo]bj/
+
+# Build output
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.o
